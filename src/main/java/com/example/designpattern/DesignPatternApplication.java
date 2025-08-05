@@ -43,7 +43,7 @@ public class DesignPatternApplication {
 //        CompositePatternMain.main(args);
 //        FacadePatternMain.main(args);
 //        FlyweightPatternMain.main(args);
-        StrategyPatternMain.main(args);
+//        StrategyPatternMain.main(args);
 //        ObserverPatternMain.main(args);
     }
 
