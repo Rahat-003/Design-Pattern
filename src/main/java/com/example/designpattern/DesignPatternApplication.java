@@ -11,10 +11,12 @@ import com.example.designpattern.FactoryPattern.FactoryPatternMain;
 import com.example.designpattern.FlyweightPattern.FlyweightPatternMain;
 import com.example.designpattern.IteratorPattern.IteratorPatternMain;
 import com.example.designpattern.MediatorPattern.MediatorPatternMain;
+import com.example.designpattern.ObserverPattern.ObserverPatternMain;
 import com.example.designpattern.PrototypePattern.PrototypePatternMain;
 import com.example.designpattern.ProxyPattern.ProxyPatternMain;
 import com.example.designpattern.SingletonPattern.SingletonPatternMain;
 import com.example.designpattern.StatePattern.StatePatternMain;
+import com.example.designpattern.StrategyPattern.StrategyPatternMain;
 import com.example.designpattern.TemplateMethodPattern.TemplateMethodPatternMain;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
@@ -40,8 +42,9 @@ public class DesignPatternApplication {
 //        ProxyPatternMain.main(args);
 //        CompositePatternMain.main(args);
 //        FacadePatternMain.main(args);
-        FlyweightPatternMain.main(args);
-
+//        FlyweightPatternMain.main(args);
+//        StrategyPatternMain.main(args);
+        ObserverPatternMain.main(args);
     }
 
 

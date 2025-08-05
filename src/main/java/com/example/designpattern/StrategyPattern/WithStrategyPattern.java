@@ -21,12 +21,12 @@ class DebitCardPayment implements PaymentStrategy {
 
 
 class PaymentService {
-    private PaymentStrategy strategy;
+    private PaymentStrategy paymentStrategy;
     public void setPaymentStrategy(PaymentStrategy strategy) {
-        this.strategy = strategy;
+        this.paymentStrategy = strategy;
     }
     public void pay() {
-        strategy.processPayment();
+        paymentStrategy.processPayment();
     }
 }
 
@@ -37,8 +37,9 @@ public class WithStrategyPattern {
         PaymentService paymentService = new PaymentService();
 
         paymentService.setPaymentStrategy(new CreditCardPayment());
-//        paymentService.setPaymentStrategy(new DebitCardPayment());
+        paymentService.pay();
 
+        paymentService.setPaymentStrategy(new DebitCardPayment());
         paymentService.pay();
     }
 }

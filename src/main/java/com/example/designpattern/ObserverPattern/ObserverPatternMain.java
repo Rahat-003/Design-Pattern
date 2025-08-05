@@ -17,7 +17,7 @@ public class ObserverPatternMain {
 
         weatherStation.setTemperature(150);
 
-        weatherStation.deleteObserver(displayDevice);
+        weatherStation.deleteObserver(mobileDevice);
 
         weatherStation.setTemperature(100);
 
